@@ -73,6 +73,17 @@ section{padding:44px 0 8px}
 .pub-links{display:flex;gap:8px;flex-wrap:wrap}
 .plink{font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:8px;padding:6px 12px;background:#fbfcfe;color:var(--blue)}
 .plink:hover{background:var(--blue-soft);text-decoration:none}
+/* SECTION: teaser */
+.pub-teaser{margin:4px 0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:8px}
+.pub-teaser img{display:block;width:100%;height:auto;border-radius:6px}
+.pub-teaser figcaption{font-size:12px;color:var(--muted);margin-top:6px;text-align:center}
+/* SECTION: awards */
+.awards{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.awards li{display:flex;gap:12px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14.5px;flex-wrap:wrap}
+.award-place{flex:0 0 auto;font-weight:700;font-size:12.5px;border-radius:6px;padding:3px 10px;white-space:nowrap}
+.award-place.p1{background:#fdf6e3;color:#a16207;border:1px solid #f0e2b6}
+.award-place.p2{background:#eef2f7;color:#475569;border:1px solid #dbe3ee}
+.award-place.p3{background:#f7ede4;color:#9a3412;border:1px solid #ecd4c0}
 /* SECTION: experience */
 .tl{list-style:none;margin:0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
@@ -112,6 +123,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#publications">Publications</a>
+      <a href="#awards">Awards</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="https://scholar.google.com/citations?user=-WuU7bQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
@@ -167,28 +179,31 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
   <!-- SECTION: publications -->
   <section id="publications">
     <h2 class="sec-title">Selected Publications</h2>
-    <p class="sec-sub">Recent work in 2026 · full list on <a href="https://scholar.google.com/citations?user=-WuU7bQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
+    <p class="sec-sub">Recent work in 2026 · full list on <a href="https://scholar.google.com/citations?user=-WuU7bQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> · <sup>†</sup> corresponding author</p>
 
     <article class="pub">
       <div class="pub-top">
-        <span class="badge pre">arXiv preprint</span><span class="badge year">2026</span>
+        <span class="badge pre">arXiv preprint</span><span class="badge year">2026</span><span class="badge lead">Corresponding Author</span>
       </div>
       <h3>GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization</h3>
-      <p class="authors">Runqi Meng, Zonghao Lin, Anqi Tang, Ziyang Zong, An Yan, Yingfang Zhu, Fengjie Zhu, <strong>Leilei Cao</strong></p>
+      <p class="authors">Runqi Meng, Zonghao Lin, Anqi Tang, Ziyang Zong, An Yan, Yingfang Zhu, Fengjie Zhu, <strong>Leilei Cao</strong><sup>†</sup></p>
       <p class="desc">Text-guided one-step video relighting that combines geometry-anchored lighting conditioning with source-guided temporal stabilization for spatially accurate, flicker-free illumination editing.</p>
+      <figure class="pub-teaser"><img class="teaser-img" alt="GLOSS-Relight teaser: source and relit videos, user study and inference latency" data-image="https://runqimeng.github.io/GLOSS-Relight-HomePage/assets/paper/motivation.png"><figcaption>Teaser · official project page</figcaption></figure>
       <div class="pub-links">
         <a class="plink" href="https://arxiv.org/abs/2612.03474" target="_blank" rel="noopener">arXiv:2612.03474</a>
         <a class="plink" href="https://arxiv.org/pdf/2612.03474" target="_blank" rel="noopener">PDF</a>
+        <a class="plink" href="https://runqimeng.github.io/GLOSS-Relight-HomePage/" target="_blank" rel="noopener">Project Page</a>
       </div>
     </article>
 
     <article class="pub">
       <div class="pub-top">
-        <span class="badge pre">arXiv preprint</span><span class="badge year">2026</span>
+        <span class="badge pre">arXiv preprint</span><span class="badge year">2026</span><span class="badge lead">Corresponding Author</span>
       </div>
       <h3>A Bridge from Paste to Place: Physics-Guided One-Step Image Composition via Object-Scene Interaction</h3>
-      <p class="authors">Hongzhen Li, Youwei Pan, Yingfang Zhu, Sen Zhu, Fengjie Zhu, <strong>Leilei Cao</strong></p>
+      <p class="authors">Hongzhen Li, Youwei Pan, Yingfang Zhu, Sen Zhu, Fengjie Zhu, <strong>Leilei Cao</strong><sup>†</sup></p>
       <p class="desc">Paste2Place: an end-to-end, physics-guided flow-based model that bridges pasted inputs to realistic composites in one step, supported by the P2P-Data training set and P2P-Bench benchmark.</p>
+      <figure class="pub-teaser"><img class="teaser-img" alt="Paste2Place teaser: image composition vs reference-based insertion vs foreground relighting" data-image="https://arxiv.org/html/2611.09387v2/task_definition_single_column.png"><figcaption>Teaser · Figure 1 of the paper</figcaption></figure>
       <div class="pub-links">
         <a class="plink" href="https://arxiv.org/abs/2611.09387" target="_blank" rel="noopener">arXiv:2611.09387</a>
         <a class="plink" href="https://arxiv.org/pdf/2611.09387" target="_blank" rel="noopener">PDF</a>
@@ -202,12 +217,31 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
       <h3>OSOR: One-Step Diffusion Inpainting for Effect-Aware Object Removal</h3>
       <p class="authors">Qinming Zhou, Chenxi Sun, Deyang Kong, Junhao He, Xiangheng Tang, Peike Yu, Haotian Wu, <strong>Leilei Cao</strong>, Linfeng Zhang</p>
       <p class="desc">One-step diffusion inpainting for efficient, effect-aware and mask-robust object removal, achieving 4×–30× faster inference than strong multi-step diffusion baselines. Lecture Notes in Computer Science, vol. 17035, pp. 367–384, Springer.</p>
+      <figure class="pub-teaser"><img class="teaser-img" alt="OSOR teaser: effect-aware object removal examples" data-image="https://raw.githubusercontent.com/Zhouqm-Git/osor/main/assets/first.png"><figcaption>Teaser · official repository</figcaption></figure>
       <div class="pub-links">
         <a class="plink" href="https://link.springer.com/chapter/10.1007/978-3-032-37464-6_20" target="_blank" rel="noopener">Springer</a>
         <a class="plink" href="https://doi.org/10.1007/978-3-032-37464-6_20" target="_blank" rel="noopener">DOI</a>
         <a class="plink" href="https://github.com/Zhouqm-Git/osor" target="_blank" rel="noopener">Code</a>
+        <a class="plink" href="https://zhouqm-git.github.io/osor/" target="_blank" rel="noopener">Project Page</a>
       </div>
     </article>
+  </section>
+
+  <!-- SECTION: awards -->
+  <section id="awards">
+    <h2 class="sec-title">Competition Awards</h2>
+    <p class="sec-sub">Challenge rankings at ICCV / CVPR workshops</p>
+    <ul class="awards">
+      <li><span class="award-place p1">First Place</span>ICCV 2021 OVIS Challenge</li>
+      <li><span class="award-place p2">Second Place</span>ICCV 2021 VIPriors-ReID Challenge</li>
+      <li><span class="award-place p2">Second Place</span>ICCV 2021 VIPriors-Instance Segmentation Challenge</li>
+      <li><span class="award-place p2">Second Place</span>CVPR 2022 RVOS Challenge</li>
+      <li><span class="award-place p3">Third Place</span>CVPR 2022 Agriculture-Vision Prize Challenge</li>
+      <li><span class="award-place p3">Third Place</span>CVPR 2022 AVA Challenge</li>
+      <li><span class="award-place p2">Second Place</span>ICCV 2025 LSVOS Challenge – RVOS Track</li>
+      <li><span class="award-place p2">Second Place</span>ICCV 2025 LSVOS Challenge – VOS Track</li>
+      <li><span class="award-place p2">Second Place</span>CVPR 2026 UG2+ Challenge – Track 3</li>
+    </ul>
   </section>
 
   <!-- SECTION: experience -->
@@ -222,7 +256,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
         <p class="duty">Leads CV foundational capability building and team management; drives R&amp;D and deployment of AIGC visual generation and editing technologies.</p>
       </li>
       <li class="past">
-        <div class="org">Zhejiang University · Yangtze River Delta Innovation Center</div>
+        <div class="org">Zhejiang University Yangtze River Delta Innovation Center</div>
         <div class="pos">Specially-Appointed Researcher</div>
         <p class="duty">Research and applications of smart ecology and visual intelligence technologies.</p>
       </li>
@@ -287,6 +321,19 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
     showFallback();
   });
   img.src = img.dataset.image;
+})();
+/* SECTION: teasers */
+(function () {
+  var els = document.querySelectorAll('img.teaser-img');
+  for (var i = 0; i < els.length; i++) {
+    (function (el) {
+      el.addEventListener('error', function () {
+        var fig = el.closest('figure');
+        if (fig) { fig.style.display = 'none'; }
+      });
+      el.src = el.dataset.image;
+    })(els[i]);
+  }
 })();
 </script>
 </body>
