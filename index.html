@@ -127,7 +127,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="https://scholar.google.com/citations?user=-WuU7bQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
-      <a href="https://github.com/LeileiCao" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:mcaoleilei@sina.com">Email</a>
     </div>
   </div>
 </nav>
@@ -136,7 +136,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="photo-box">
-      <img id="portrait" alt="Portrait of Leilei Cao" data-image="photo.jpg">
+      <img id="portrait" alt="Portrait of Leilei Cao" data-image="photo.jpg" data-fallback="photo.jpg">
       <span class="photo-fallback" id="photoFallback">LC</span>
     </div>
     <div>
@@ -153,7 +153,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
       </div>
       <div class="btn-row">
         <a class="btn solid" href="https://scholar.google.com/citations?user=-WuU7bQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        <a class="btn ghost" href="https://github.com/LeileiCao" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="mailto:mcaoleilei@sina.com">mcaoleilei@sina.com</a>
       </div>
     </div>
   </div>
@@ -217,7 +217,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
       <h3>OSOR: One-Step Diffusion Inpainting for Effect-Aware Object Removal</h3>
       <p class="authors">Qinming Zhou, Chenxi Sun, Deyang Kong, Junhao He, Xiangheng Tang, Peike Yu, Haotian Wu, <strong>Leilei Cao</strong>, Linfeng Zhang</p>
       <p class="desc">One-step diffusion inpainting for efficient, effect-aware and mask-robust object removal, achieving 4×–30× faster inference than strong multi-step diffusion baselines. Lecture Notes in Computer Science, vol. 17035, pp. 367–384, Springer.</p>
-      <figure class="pub-teaser"><img class="teaser-img" alt="OSOR teaser: effect-aware object removal examples" data-image="https://raw.githubusercontent.com/Zhouqm-Git/osor/main/assets/first.png"><figcaption>Teaser · official repository</figcaption></figure>
+      <figure class="pub-teaser"><img class="teaser-img" alt="OSOR teaser: contact shadows, cast shadows, reflections and lighting effects removal examples" data-image="osor-teaser.jpg" data-fallback="osor-teaser.jpg"><figcaption>Teaser · effect-aware object removal</figcaption></figure>
       <div class="pub-links">
         <a class="plink" href="https://link.springer.com/chapter/10.1007/978-3-032-37464-6_20" target="_blank" rel="noopener">Springer</a>
         <a class="plink" href="https://doi.org/10.1007/978-3-032-37464-6_20" target="_blank" rel="noopener">DOI</a>
@@ -303,7 +303,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
     <span>© 2026 Leilei Cao · Last updated December 2026</span>
     <span class="foot-links">
       <a href="https://scholar.google.com/citations?user=-WuU7bQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="https://github.com/LeileiCao" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:mcaoleilei@sina.com">mcaoleilei@sina.com</a>
     </span>
   </div>
 </footer>
@@ -328,8 +328,13 @@ footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
   for (var i = 0; i < els.length; i++) {
     (function (el) {
       el.addEventListener('error', function () {
-        var fig = el.closest('figure');
-        if (fig) { fig.style.display = 'none'; }
+        if (!el.dataset.tried && el.dataset.fallback) {
+          el.dataset.tried = '1';
+          el.src = el.dataset.fallback;
+        } else {
+          var fig = el.closest('figure');
+          if (fig) { fig.style.display = 'none'; }
+        }
       });
       el.src = el.dataset.image;
     })(els[i]);
